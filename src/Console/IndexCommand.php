@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Kindred\Console;
+namespace ErnestDefoe\Kindred\Console;
 
-use Ernestdefoe\Kindred\WordIndex;
+use ErnestDefoe\Kindred\WordIndex;
 use Flarum\Console\AbstractCommand;
 use Symfony\Component\Console\Input\InputOption;
 

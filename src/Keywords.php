@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Kindred;
+namespace ErnestDefoe\Kindred;
 
 /**
  * The words in a title that say what it is about.

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Kindred\Tests\integration\api;
+namespace ErnestDefoe\Kindred\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Kindred\WordIndex;
+use ErnestDefoe\Kindred\WordIndex;
 use Flarum\Discussion\Discussion;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\Tags\Tag;

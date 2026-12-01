@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Kindred;
+namespace ErnestDefoe\Kindred;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

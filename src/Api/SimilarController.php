@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Kindred\Api;
+namespace ErnestDefoe\Kindred\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Kindred\Matcher;
+use ErnestDefoe\Kindred\Matcher;
 use Flarum\Discussion\Discussion;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Http\RequestUtil;

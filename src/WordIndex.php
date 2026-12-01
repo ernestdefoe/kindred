@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Kindred;
+namespace ErnestDefoe\Kindred;
 
 use Flarum\Discussion\Discussion;
 use Illuminate\Database\ConnectionInterface;

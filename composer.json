@@ -31,12 +31,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Kindred\\": "src/"
-        }
+            "ErnestDefoe\\Kindred\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Kindred\\Tests\\": "tests/"
+            "ErnestDefoe\\Kindred\\Tests\\": "tests/"
         }
     },
     "extra": {

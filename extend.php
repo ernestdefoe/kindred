@@ -1,7 +1,7 @@
 <?php
 
-use Ernestdefoe\Kindred\Api\SimilarController;
-use Ernestdefoe\Kindred\Console\IndexCommand;
+use ErnestDefoe\Kindred\Api\SimilarController;
+use ErnestDefoe\Kindred\Console\IndexCommand;
 use Flarum\Extend;
 
 return [
@@ -23,8 +23,8 @@ return [
     // Each title's words, for matching without a scan of every title (see
     // TitleWords): stored on create, replaced whenever the title changes.
     (new Extend\Event())
-        ->listen('eloquent.created: Flarum\\Discussion\\Discussion', 'Ernestdefoe\\Kindred\\TitleWords@created')
-        ->listen('eloquent.updated: Flarum\\Discussion\\Discussion', 'Ernestdefoe\\Kindred\\TitleWords@updated'),
+        ->listen('eloquent.created: Flarum\\Discussion\\Discussion', 'ErnestDefoe\\Kindred\\TitleWords@created')
+        ->listen('eloquent.updated: Flarum\\Discussion\\Discussion', 'ErnestDefoe\\Kindred\\TitleWords@updated'),
 
     (new Extend\Console())
         ->command(IndexCommand::class),

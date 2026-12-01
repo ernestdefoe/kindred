@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\Kindred\WordIndex;
+use ErnestDefoe\Kindred\WordIndex;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Schema\Builder;
 
